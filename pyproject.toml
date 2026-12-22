@@ -1,0 +1,21 @@
+[build-system]
+requires = ["briefcase"]
+build-backend = "briefcase.integrations.backend"
+
+[tool.briefcase]
+project_name = "Tarteel Plus"
+bundle = "com.example"
+version = "0.1.0"
+url = "https://example.com/tarteelplus"
+license = "MIT"
+author = "Tarteel Plus"
+author_email = "user@example.com"
+
+[tool.briefcase.app.tarteelplus]
+formal_name = "Tarteel Plus"
+description = "Quran reading app"
+sources = ["src/tarteelplus"]
+requires = []
+
+[tool.briefcase.app.tarteelplus.android]
+permission = ["INTERNET"]
